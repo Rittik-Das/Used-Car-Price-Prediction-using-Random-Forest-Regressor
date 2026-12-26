@@ -1,0 +1,11 @@
+{
+  "log_target": false,
+  "best_cv_r2": 0.8618284173151313,
+  "params": {
+    "n_estimators": 100,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "max_depth": 20
+  }
+}
