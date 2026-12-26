@@ -2,6 +2,9 @@
 
 An end-to-end, **leakage-free** machine learning pipeline that estimates fair market listing prices (`selling_price`, in ₹) for pre-owned cars in India using the CarDekho dataset. The project is structured into two independently executable notebooks covering Exploratory Data Analysis (EDA) and Feature Engineering / Modeling, backed by a single serialized inference pipeline.
 
+**Team:** Team Neural Nexus  
+**Pipeline:** 2-part notebook workflow (`01_exploratory_data_analysis.ipynb` → `02_feature_engineering_and_modeling.ipynb`)
+
 ---
 
 ## 1. Project Overview
