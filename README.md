@@ -2,9 +2,6 @@
 
 An end-to-end, **leakage-free** machine learning pipeline that estimates fair market listing prices (`selling_price`, in ₹) for pre-owned cars in India using the CarDekho dataset. The project is structured into two independently executable notebooks covering Exploratory Data Analysis (EDA) and Feature Engineering / Modeling, backed by a single serialized inference pipeline.
 
-**Team:** Team Neural Nexus  
-**Pipeline:** 2-part notebook workflow (`01_exploratory_data_analysis.ipynb` → `02_feature_engineering_and_modeling.ipynb`)
-
 ---
 
 ## 1. Project Overview
@@ -32,8 +29,7 @@ Used-Car-Price-Prediction-using-Random-Forest-Regressor/
 │   └── car_price_pipeline.pkl                 # Complete preprocessing + tuned RF bundle (~87.3 MB)
 ├── notebooks/
 │   ├── 01_exploratory_data_analysis.ipynb     # Notebook 01: EDA & data quality audit
-│   ├── 02_feature_engineering_and_modeling.ipynb  # Notebook 02: Pipeline, tuning, eval & SHAP
-│   └── Used_Car_Price_Prediction_Random_Forest.ipynb # Original combined notebook (preserved)
+│   └── 02_feature_engineering_and_modeling.ipynb  # Notebook 02: Pipeline, tuning, eval & SHAP
 ├── references/
 │   ├── problem_statement.md
 │   ├── project_workflow.png
@@ -49,6 +45,7 @@ Used-Car-Price-Prediction-using-Random-Forest-Regressor/
 │   └── figures/
 │       ├── eda/                               # 8 EDA plots (01–08)
 │       └── modeling/                          # 8 modeling & explainability plots (01–08)
+├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
